@@ -5,9 +5,159 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="./img/webpack.svg" type="image/svg+xml" />
     <title><%= htmlWebpackPlugin.options.title %></title>
+  
   </head>
   <body>
-    <img src="./img/webpack.svg" alt="Логотип Webpack" width="200" />
-    <h3>Добро пожаловать в стартовый шаблон Webpack 5</h3>
+    <!-- ПЕРВАЯ ЧАСТЬ -->
+    <div class="bar">
+        <ul class="left">
+                  <li><button class="menu"><img class="icons" src="./img/burger.svg" alt="burger-images"></button></li>
+                  <li class="tablet"><div class="divider"></div></li>
+                  <li><img src="./img/Group (1).png" alt="group-images"></li>
+                </ul>
+            <ul class="right">
+                <li class="tablet"><img class="icons" src="./img/call.svg" alt="telephone-images"></li>
+                <li class="tablet"><img class="icons" src="./img/chat.svg" alt="sms-images"></li>
+                <li class="tablet"><img class="icons" src="./img/profile.svg" alt="profile-images"></li>
+                <li><div class="divider"></div></li>
+                <li><img class="icons" src="./img/repair.svg" alt="repair-images"></li>
+                <li><img class="icons" src="./img/checkstatus.svg" alt="checkstatus-images"></li>
+            </ul>
+    </div>
+    <div class="main-container">
+      <div class="services">
+        <div class="border-h1">
+          <h1>Услуги и сервисы</h1>
+        </div>  
+        <div class="nav-section">
+          <button class="services-section">
+            Оставить заявку
+            <img class="icons" src="./img/repair.svg" alt="repair" />
+          </button>
+          <button class="services-section">
+            Статус ремонта<img
+              class="icons"
+              src="./img/checkstatus.svg"
+              alt="checktsatus"
+            />
+          </button>
+        </div>
+      </div>
+      <nav>
+        <ul class="navigation">
+        <li><button class="nav-btn">Ремонтируемые бренты</button></li>
+        <li><button class="nav-btn">Ремонтируемые устройства</button></li>
+        <li><button class="nav-btn">Цены на услуги</button></li>
+        <li><button class="nav-btn">Адреса сервисных центров</button></li>
+        <li><button class="nav-btn">Специальные цены</button></li>
+        <li><button class="nav-btn-last">Отзывы</button></li>
+        </ul>
+      </nav>
+
+      <div class="main">
+        <div class="text">
+          <p class="info-1">
+            Мы являемся авторизованным сервисным центром по ремонту техники
+            Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с
+            официальной гарантией производителя.
+          </p>
+          <p class="info-2">
+            Мы успешно работаем с 1992 года и заслужили репутацию надежного
+            партнера, что подтверждает большое количество постоянных клиентов.
+            Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою
+            очередь, советуют нас родным и близким.
+          </p>
+         
+            <button class="latter-btn">
+            <img class="down-arrow" src="./img/icon.svg" alt="Down arrow" />
+            Читать далее
+          </button>
+          
+        </div>
+        <div class="main-img">
+          <img
+            class="fon-img"
+            src="./img/_MG_3223.png"
+            alt="backgroundfoto"
+          />
+        </div>
+      </div>
+    </div>
+<!-- ВТОРАЯ ЧАСТЬ -->
+
+    <aside class="nav-menu">
+      <div class="nav-menu-backdrop"></div>
+      <div class="nav-menu-content">
+        <div class="main">
+          <div class="nav-menu_head">
+          <div class="left">
+            <img class="delete" src="./img/delete.svg" alt="delete.icons">
+            <img src="./img/Group (1).png" alt="group-images">
+          </div>
+          <div class="right">
+            <img class="icons" src="./img/checkstatus.svg" alt="checkstatus-images">
+          </div>
+      </div>
+      <ul class="nav-menu__section">
+        <li>Ремонт техники</li>
+        <li>Услуги и сервисы</li>
+        <li>Корпоративным клиентам</li>
+        <li>Продавцам техники</li>
+        <li>Партнерам</li>
+        <li>Производителям</li>
+        <li>Наши сервисные центры</li>
+        <li>Контакты</li>
+      </ul>
+        </div>
+      <div class="nav-menu_footer">
+        <div class="nav-menu_footer__img">
+          <img class="icons" src="./img/call.svg" alt="telephone-images">
+        <img class="icons" src="./img/chat.svg" alt="sms-images">
+        <img class="icons" src="./img/profile.svg" alt="profile-images">
+        </div>
+        <p>mail@cps.com</p>
+        <span class="contact">8 800 890 8900</span>
+        <ul class="nav-menu__lang">
+          <li>RU</li>
+          <li>EN</li>
+          <li>CH</li>
+        </ul>
+      </div>
+    </div>
+    </aside>
+
+<!-- ТРЕТЬЯ ЧАСТЬ  -->
+
+    <div class="title">
+         <h1>РЕМОНТ ТЕХНИКИ РАЗЛИЧНЫХ БРЕНДОВ</h1>
+    </div>
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
+            <div class="swiper-slide"><img src="./img/cat1 copy samsung.svg" alt="samsung-icons"></div>
+            <div class="swiper-slide"><img src="./img/cat1 copy apple.svg" alt="apple-icons"></div>
+            <div class="swiper-slide"><img src="./img/cat1 copy viewsonic.svg" alt="viewsonic-icons"></div>
+            <div class="swiper-slide"><img src="./img/cat1 copy bosch..svg" alt="bosch-icons"></div>
+            <div class="swiper-slide"><img src="./img/cat1 copy hp.svg" alt="hp-icons"></div>
+
+            <div class="swiper-slide swiper-slide-hidden"><img src="./img/cat1 copy acer.svg" alt="acer-icons"></div>
+            <div class="swiper-slide swiper-slide-hidden"><img src="./img/cat1 copy sony.svg" alt="sony-icons"></div>
+
+            <div class="swiper-slide swiper-slide-extra"><img src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
+            <div class="swiper-slide swiper-slide-extra"><img src="./img/cat1 copy samsung.svg" alt="samsung-icons"></div>
+            <div class="swiper-slide swiper-slide-extra"><img src="./img/cat1 copy apple.svg" alt="apple-icons"></div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+
+    </div>
+
+    <div class="open-btn"><img class="btn-icons" src="./img/icon.svg" alt="icons.btn"><button class="open-btn__button">Показать все</button></div>
+
+    <script src="js/index.js"></script>
   </body>
 </html>
+
+<!-- ЧЕТВЕРТАЯ ЧАСТЬ -->
+
+<script src="js/index.js"></script>
