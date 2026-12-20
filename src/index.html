@@ -3,80 +3,80 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="./img/webpack.svg" type="image/svg+xml" />
+    <link rel="icon" href="./img/" type="image/svg+xml" />
     <title><%= htmlWebpackPlugin.options.title %></title>
   
   </head>
   <body>
     <!-- ПЕРВАЯ ЧАСТЬ -->
-    <div class="bar">
-        <ul class="left">
-                  <li><button class="menu"><img class="icons" src="./img/burger.svg" alt="burger-images"></button></li>
-                  <li class="tablet"><div class="divider"></div></li>
-                  <li><img src="./img/Group (1).png" alt="group-images"></li>
+     <div class="header">
+        <ul class="header__left">
+                  <li class="header__item"><button class="header__burger-btn"><img class="header__icon" src="./img/burger.svg" alt="burger-images"></button></li>
+                  <li class="header__item header__item--tablet"><div class="header__divider"></div></li>
+                  <li class="header__item"><img class="header__logo" src="./img/Group (1).png" alt="group-images"></li>
                 </ul>
-            <ul class="right">
-                <li class="tablet"><img class="icons" src="./img/call.svg" alt="telephone-images"></li>
-                <li class="tablet"><img class="icons" src="./img/chat.svg" alt="sms-images"></li>
-                <li class="tablet"><img class="icons" src="./img/profile.svg" alt="profile-images"></li>
-                <li><div class="divider"></div></li>
-                <li><img class="icons" src="./img/repair.svg" alt="repair-images"></li>
-                <li><img class="icons" src="./img/checkstatus.svg" alt="checkstatus-images"></li>
+            <ul class="header__right">
+                <li class="header__item header__item--tablet"><img class="header__icon" src="./img/call.svg" alt="telephone-images"></li>
+                <li class="header__item header__item--tablet"><img class="header__icon" src="./img/chat.svg" alt="sms-images"></li>
+                <li class="header__item header__item--tablet"><img class="header__icon" src="./img/profile.svg" alt="profile-images"></li>
+                <li class="header__item"><div class="header__divider"></div></li>
+                <li class="header__item"><img class="header__icon" src="./img/repair.svg" alt="repair-images"></li>
+                <li class="header__item"><img class="header__icon" src="./img/checkstatus.svg" alt="checkstatus-images"></li>
             </ul>
     </div>
-    <div class="main-container">
+    <div class="main">
       <div class="services">
-        <div class="border-h1">
-          <h1>Услуги и сервисы</h1>
+        <div class="services__title-wrap">
+          <h1 class="services__title">Услуги и сервисы</h1>
         </div>  
-        <div class="nav-section">
-          <button class="services-section">
+        <div class="services__actions">
+          <button class="services__action-btn">
             Оставить заявку
-            <img class="icons" src="./img/repair.svg" alt="repair" />
+            <img class="services__action-icon" src="./img/repair.svg" alt="repair" />
           </button>
-          <button class="services-section">
+          <button class="services__action-btn">
             Статус ремонта<img
-              class="icons"
+              class="services__action-icon"
               src="./img/checkstatus.svg"
               alt="checktsatus"
             />
           </button>
         </div>
       </div>
-      <nav>
-        <ul class="navigation">
-        <li><button class="nav-btn">Ремонтируемые бренты</button></li>
-        <li><button class="nav-btn">Ремонтируемые устройства</button></li>
-        <li><button class="nav-btn">Цены на услуги</button></li>
-        <li><button class="nav-btn">Адреса сервисных центров</button></li>
-        <li><button class="nav-btn">Специальные цены</button></li>
-        <li><button class="nav-btn-last">Отзывы</button></li>
+      <nav class="nav">
+        <ul class="nav__list">
+        <li class="nav__item"><button class="nav__btn">Ремонтируемые бренты</button></li>
+        <li class="nav__item"><button class="nav__btn">Ремонтируемые устройства</button></li>
+        <li class="nav__item"><button class="nav__btn">Цены на услуги</button></li>
+        <li class="nav__item"><button class="nav__btn">Адреса сервисных центров</button></li>
+        <li class="nav__item"><button class="nav__btn">Специальные цены</button></li>
+        <li class="nav__item"><button class="nav__btn nav__btn--last">Отзывы</button></li>
         </ul>
       </nav>
 
-      <div class="main">
-        <div class="text">
-          <p class="info-1">
+      <div class="about">
+        <div class="about__content">
+          <p class="about__text about__text--first">
             Мы являемся авторизованным сервисным центром по ремонту техники
             Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с
             официальной гарантией производителя.
           </p>
-          <p class="info-2">
+          <p class="about__text about__text--second">
             Мы успешно работаем с 1992 года и заслужили репутацию надежного
             партнера, что подтверждает большое количество постоянных клиентов.
             Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою
             очередь, советуют нас родным и близким.
           </p>
          
-            <button class="latter-btn">
-            <img class="down-arrow" src="./img/icon.svg" alt="Down arrow" />
+            <button class="about__more-btn">
+            <img class="about__more-icon" src="./img/icon.svg" alt="Down arrow" />
             Читать далее
           </button>
           
         </div>
-        <div class="main-img">
+        <div class="about__image-wrap">
           <img
-            class="fon-img"
+            class="about__image"
             src="./img/_MG_3223.png"
             alt="backgroundfoto"
           />
@@ -86,41 +86,41 @@
 <!-- ВТОРАЯ ЧАСТЬ -->
 
     <aside class="nav-menu">
-      <div class="nav-menu-backdrop"></div>
-      <div class="nav-menu-content">
-        <div class="main">
-          <div class="nav-menu_head">
-          <div class="left">
-            <img class="delete" src="./img/delete.svg" alt="delete.icons">
-            <img src="./img/Group (1).png" alt="group-images">
+      <div class="nav-menu__backdrop"></div>
+      <div class="nav-menu__content">
+        <div class="nav-menu__body">
+          <div class="nav-menu__head">
+          <div class="nav-menu__left">
+            <img class="nav-menu__close-btn" src="./img/delete.svg" alt="delete.icons">
+            <img class="nav-menu__logo" src="./img/Group (1).png" alt="group-images">
           </div>
-          <div class="right">
-            <img class="icons" src="./img/checkstatus.svg" alt="checkstatus-images">
+          <div class="nav-menu__right">
+            <img class="nav-menu__icon" src="./img/checkstatus.svg" alt="checkstatus-images">
           </div>
       </div>
-      <ul class="nav-menu__section">
-        <li>Ремонт техники</li>
-        <li>Услуги и сервисы</li>
-        <li>Корпоративным клиентам</li>
-        <li>Продавцам техники</li>
-        <li>Партнерам</li>
-        <li>Производителям</li>
-        <li>Наши сервисные центры</li>
-        <li>Контакты</li>
+      <ul class="nav-menu__list">
+        <li class="nav-menu__item">Ремонт техники</li>
+        <li class="nav-menu__item">Услуги и сервисы</li>
+        <li class="nav-menu__item">Корпоративным клиентам</li>
+        <li class="nav-menu__item">Продавцам техники</li>
+        <li class="nav-menu__item">Партнерам</li>
+        <li class="nav-menu__item">Производителям</li>
+        <li class="nav-menu__item">Наши сервисные центры</li>
+        <li class="nav-menu__item">Контакты</li>
       </ul>
         </div>
-      <div class="nav-menu_footer">
-        <div class="nav-menu_footer__img">
-          <img class="icons" src="./img/call.svg" alt="telephone-images">
-        <img class="icons" src="./img/chat.svg" alt="sms-images">
-        <img class="icons" src="./img/profile.svg" alt="profile-images">
+      <div class="nav-menu__footer">
+        <div class="nav-menu__actions">
+          <img class="nav-menu__icon" src="./img/call.svg" alt="telephone-images">
+        <img class="nav-menu__icon" src="./img/chat.svg" alt="sms-images">
+        <img class="nav-menu__icon" src="./img/profile.svg" alt="profile-images">
         </div>
-        <p>mail@cps.com</p>
-        <span class="contact">8 800 890 8900</span>
-        <ul class="nav-menu__lang">
-          <li>RU</li>
-          <li>EN</li>
-          <li>CH</li>
+        <p class="nav-menu__email">mail@cps.com</p>
+        <span class="nav-menu__phone">8 800 890 8900</span>
+        <ul class="nav-menu__lang-list">
+          <li class="nav-menu__lang-item">RU</li>
+          <li class="nav-menu__lang-item">EN</li>
+          <li class="nav-menu__lang-item">CH</li>
         </ul>
       </div>
     </div>
@@ -128,36 +128,139 @@
 
 <!-- ТРЕТЬЯ ЧАСТЬ  -->
 
-    <div class="title">
-         <h1>РЕМОНТ ТЕХНИКИ РАЗЛИЧНЫХ БРЕНДОВ</h1>
+   <div class="brands__header">
+         <h1 class="brands__title">РЕМОНТ ТЕХНИКИ РАЗЛИЧНЫХ БРЕНДОВ</h1>
     </div>
-    <div class="swiper">
-        <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
-            <div class="swiper-slide"><img src="./img/cat1 copy samsung.svg" alt="samsung-icons"></div>
-            <div class="swiper-slide"><img src="./img/cat1 copy apple.svg" alt="apple-icons"></div>
-            <div class="swiper-slide"><img src="./img/cat1 copy viewsonic.svg" alt="viewsonic-icons"></div>
-            <div class="swiper-slide"><img src="./img/cat1 copy bosch..svg" alt="bosch-icons"></div>
-            <div class="swiper-slide"><img src="./img/cat1 copy hp.svg" alt="hp-icons"></div>
+    <div class="swiper brands__slider">
+        <div class="swiper-wrapper brands__wrapper">
+            <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
+            <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy samsung.svg" alt="samsung-icons"></div>
+            <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy apple.svg" alt="apple-icons"></div>
+            <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy viewsonic.svg" alt="viewsonic-icons"></div>
+            <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy bosch..svg" alt="bosch-icons"></div>
+            <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy hp.svg" alt="hp-icons"></div>
 
-            <div class="swiper-slide swiper-slide-hidden"><img src="./img/cat1 copy acer.svg" alt="acer-icons"></div>
-            <div class="swiper-slide swiper-slide-hidden"><img src="./img/cat1 copy sony.svg" alt="sony-icons"></div>
+            <div class="swiper-slide brands__slide brands__slide--hidden"><img class="brands__logo" src="./img/cat1 copy acer.svg" alt="acer-icons"></div>
+            <div class="swiper-slide brands__slide brands__slide--hidden"><img class="brands__logo" src="./img/cat1 copy sony.svg" alt="sony-icons"></div>
 
-            <div class="swiper-slide swiper-slide-extra"><img src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
-            <div class="swiper-slide swiper-slide-extra"><img src="./img/cat1 copy samsung.svg" alt="samsung-icons"></div>
-            <div class="swiper-slide swiper-slide-extra"><img src="./img/cat1 copy apple.svg" alt="apple-icons"></div>
+            <div class="swiper-slide brands__slide brands__slide--extra"><img class="brands__logo" src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
+            <div class="swiper-slide brands__slide brands__slide--extra"><img class="brands__logo" src="./img/cat1 copy samsung.svg" alt="samsung-icons"></div>
+            <div class="swiper-slide brands__slide brands__slide--extra"><img class="brands__logo" src="./img/cat1 copy apple.svg" alt="apple-icons"></div>
         </div>
 
-        <div class="swiper-pagination"></div>
+        <div class="swiper-pagination brands__pagination"></div>
 
     </div>
 
-    <div class="open-btn"><img class="btn-icons" src="./img/icon.svg" alt="icons.btn"><button class="open-btn__button">Показать все</button></div>
+    <div class="brands__more"><img class="brands__more-icon" src="./img/icon.svg" alt="icons.btn"><button class="brands__more-btn">Показать все</button></div>
 
+    <!-- ЧЕТВЕРТАЯ ЧАСТЬ -->
+
+     <div class="all_meny">
+        <div class="repair">
+          <div class="repair__header">
+            <h1 class="repair--title">РЕМОНТ РАЗЛИЧНЫХ ВИДОВ ТЕХНИКИ</h1>
+          </div>
+        <ul class="repair__meny">
+        <li class="repair--el">Ремонт ноутбуков<img class="repair--icon" src="./img/go.svg" alt="go"></li>
+        <li class="repair--el">Ремонт планшетов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+        <li class="repair--el">Ремонт ПК <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+        <li class="repair--el">Ремонт  мониторов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+    </ul>
+    </div>
+    <div class="repair--open">
+        <img src="./img/expand.svg" alt="expand images"><button class="repair__btn">Показать все</button>
+    </div>
+
+    <section class="price">
+
+      <div class="price__title">
+
+        <h2>ЦЕНЫ НА УСЛУГИ</h2>
+
+      </div>
+    
+        <div class="price__list">
+            <ul class="price__row">
+            <li>Ремонтные услуги</li>
+            <li>Цена</li>
+            <li>Срок</li>
+            <li></li>
+        </ul>
+
+            <ul class="price__row">
+                <li>Диагностика</li>
+                <li>Бесплатно</li>
+                <li>30 мин</li>
+                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="border"></li>
+            </ul>
+
+            <ul class="price__row">
+                <li>Замена дисплея</li>
+                <li>1 000 ₽</li>
+                <li>30-120 мин</li>
+                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="border"></li>
+            </ul>
+
+            <ul class="price__row">
+                <li>Замена полифонического динамика</li>
+                <li>1 000 ₽</li>
+                <li>30-120 мин</li>
+                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="border"></li>
+            </ul>
+
+            <ul class="price__row">
+                <li>Тестирование с выдачей технического заключения</li>
+                <li>1 000 ₽</li>
+                <li>30-120 мин</li>
+                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="border"></li>
+            </ul>
+
+            <ul class="price__row">
+                <li>Замена программного обеспечения</li>
+                <li>1 000 ₽</li>
+                <li>30-120 мин</li>
+                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+            </ul>
+        </div>
+
+        <div class="price__footer">
+
+    <p class="price__note">
+      Все цены указаны с учетом НДС. Стоимость ремонта указана на единичную услугу.
+      Для получения коммерческого предложения на постоянное обслуживание, оставьте заявку.
+    </p>
+
+    <a href="#" class="price__offer-link">
+      Получить коммерческое предложение
+      <img src="./img/more.svg" alt="больше информации" />
+    </a>
+
+  </div>
+    </section>
+     <div class="price__footer-info">
+        <div class="price__footer-first">
+            <p>© 2019 CPS </p>
+            <p> Разработано командой Apesong </p>
+        </div>
+
+        <div>
+            <p>Политика конфиденциальности</p>
+        </div>
+
+        <div>
+            <p>Информация, размещенная на данной странице, не является публичной офертой</p>
+        </div>
+    </div>
+
+    </div>
     <script src="js/index.js"></script>
   </body>
 </html>
 
-<!-- ЧЕТВЕРТАЯ ЧАСТЬ -->
 
-<script src="js/index.js"></script>
+ 

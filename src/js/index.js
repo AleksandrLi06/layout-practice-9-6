@@ -10,6 +10,7 @@ const swiper = new Swiper('.swiper', {
   loop: true,
 
   slidesPerView: 'auto',
+  spaceBetween: 16,
   centeredSlides: false,
 
   pagination: {
@@ -18,37 +19,37 @@ const swiper = new Swiper('.swiper', {
   }
 })
 
-const hiddenSlides = document.querySelectorAll('.swiper-slide-hidden')
-const extraSlides = document.querySelectorAll('.swiper-slide-extra')
-const button = document.querySelector('.open-btn button')
-const images = document.querySelector('.btn-icons')
+const hiddenSlides = document.querySelectorAll('.brands__slide--hidden')
+const extraSlides = document.querySelectorAll('.brands__slide--extra')
+const button = document.querySelector('.brands__more-btn')
+const images = document.querySelector('.brands__more-icon')
 let isHidden = true
 
 button.addEventListener('click', () => {
   if (isHidden) {
     hiddenSlides.forEach((slide) => {
-      slide.classList.remove('swiper-slide-hidden')
+      slide.classList.remove('brands__slide--hidden')
     })
     extraSlides.forEach((slide) => {
-      slide.classList.remove('swiper-slide-extra')
+      slide.classList.remove('brands__slide--extra')
     })
-    images.classList.add('btn-icons-open')
+    images.classList.add('brands__more-icon--open')
     button.textContent = 'Скрыть'
     isHidden = false
   } else {
     if (window.innerWidth > 1020) {
       hiddenSlides.forEach((slide) => {
-        slide.classList.remove('swiper-slide-hidden')
+        slide.classList.remove('brands__slide--hidden')
       })
     } else {
       hiddenSlides.forEach((slide) => {
-        slide.classList.add('swiper-slide-hidden')
+        slide.classList.add('brands__slide--hidden')
       })
     }
     extraSlides.forEach((slide) => {
-      slide.classList.add('swiper-slide-extra')
+      slide.classList.add('brands__slide--extra')
     })
-    images.classList.remove('btn-icons-open')
+    images.classList.remove('brands__more-icon--open')
     button.textContent = 'Показать все'
     isHidden = true
   }
@@ -60,19 +61,19 @@ onResize()
 function onResize() {
   if (window.innerWidth > 1020) {
     hiddenSlides.forEach((slide) => {
-      slide.classList.remove('swiper-slide-hidden')
+      slide.classList.remove('brands__slide--hidden')
     })
   } else if (isHidden) {
     hiddenSlides.forEach((slide) => {
-      slide.classList.add('swiper-slide-hidden')
+      slide.classList.add('brands__slide--hidden')
     })
   }
 }
 
-const burgerBtn = document.querySelector('.menu')
+const burgerBtn = document.querySelector('.header__burger-btn')
 const navMenu = document.querySelector('.nav-menu')
-const closeBtn = document.querySelector('.delete')
-const backdrop = document.querySelector('.nav-menu-backdrop')
+const closeBtn = document.querySelector('.nav-menu__close-btn')
+const backdrop = document.querySelector('.nav-menu__backdrop')
 
 if (burgerBtn && navMenu) {
   burgerBtn.addEventListener('click', () => {

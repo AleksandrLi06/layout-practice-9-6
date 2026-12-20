@@ -12,7 +12,7 @@
   display: block;
 }
 
-.nav-menu-content {
+.nav-menu__content {
   z-index: 2;
   position: relative;
   background-color: white;
@@ -25,69 +25,69 @@
   flex-direction: column;
   justify-content: space-between;
 }
-.left {
+.nav-menu__left {
   display: flex;
   gap: 16px;
   align-items: center;
 }
-.right {
+.nav-menu__right {
   display: flex;
   align-items: center;
 }
-.delete {
+.nav-menu__close-btn {
   width: 40px;
   height: 40px;
 }
-.nav-menu_head {
+.nav-menu__head {
   display: flex;
   padding: 20px;
   justify-content: space-between;
 }
-.nav-menu__section {
+.nav-menu__list {
   display: block;
   padding-left: 24px;
 }
-.nav-menu__section li {
+.nav-menu__item {
   margin-bottom: 32px;
 }
-.nav-menu__section li:hover {
+.nav-menu__item:hover {
   opacity: 0.5;
 }
-.nav-menu__section :first-child {
+.nav-menu__list :first-child {
   color: #7e7e82;
   border-left: 4px solid #41f6d7;
   font-size: 16px;
   padding-left: 20px;
   margin-left: -24px;
 }
-.nav-menu_footer {
+.nav-menu__footer {
   width: 196px;
   padding-left: 24px;
   margin-bottom: 32px;
 }
-.nav-menu_footer__img {
+.nav-menu__actions {
   display: flex;
   width: 222px;
   gap: 16px;
 }
-.contact {
+.nav-menu__phone {
   font-size: 23px;
   font-family: 'TTLakesBold';
   width: 196px;
   display: flex;
   height: 32px;
 }
-.nav-menu__lang {
+.nav-menu__lang-list {
   display: flex;
   gap: 7px;
   padding: 0;
   margin-top: 40px;
 }
-.nav-menu__lang :first-child {
+.nav-menu__lang-list :first-child {
   color: #7e7e82;
   height: 24px;
 }
-.nav-menu-backdrop {
+.nav-menu__backdrop {
   background-color: white;
   z-index: 1;
   position: absolute;
