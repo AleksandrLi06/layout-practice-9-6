@@ -4,3 +4,16 @@
 @use 'block2';
 @use 'block3';
 @use 'blocks/block4';
+
+body {
+  background-color: #f8f8f8;
+  font-family: 'TTLakes', sans-serif;
+  margin: 0;
+}
+
+@media (min-width: 1020px) {
+  body {
+    display: flex;
+    align-items: flex-start;
+  }
+}

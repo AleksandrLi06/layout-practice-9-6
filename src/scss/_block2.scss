@@ -1,5 +1,5 @@
 .nav-menu {
-  display: none;
+  display: none ;
   position: fixed;
   top: 0;
   left: 0;
@@ -101,4 +101,34 @@ li {
 }
 img:hover {
   filter: saturate(400%);
+}
+
+@media (min-width: 1020px) {
+  .nav-menu {
+    display: block !important;
+    width: 320px;
+    position: static;
+    flex-shrink: 0;
+    z-index: auto;
+    height: 100%;
+     top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+
+  }
+
+  .main-content {
+    flex-grow: 1;
+    min-width: 0;
+  }
+
+  .nav-menu__close-btn,
+  .nav-menu__backdrop {
+    display: none;
+  }
+
+  .nav-menu__content{
+    box-shadow: none
+  }
 }
