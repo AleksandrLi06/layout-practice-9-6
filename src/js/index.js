@@ -18,6 +18,7 @@ const swiper = new Swiper('.swiper', {
     clickable: true
   }
 })
+// !-- ТРЕТЬЯ ЧАСТЬ  -->
 
 const hiddenSlides = document.querySelectorAll('.brands__slide--hidden')
 const extraSlides = document.querySelectorAll('.brands__slide--extra')
@@ -90,3 +91,40 @@ if (backdrop && navMenu) {
     navMenu.classList.remove('nav-menu--open')
   })
 }
+
+// <!-- ЧЕТВЕРТАЯ ЧАСТЬ -->
+// const swiper = new Swiper('.swiper', {
+//     direction: 'horizontal',
+//     loop: true,
+
+//     slidesPerView: 'auto',
+//     centeredSlides: false,
+
+//    pagination: {
+//     el: '.swiper-pagination',
+//     clickable: true,
+//  },
+// });
+
+const lastFourItems = document.querySelectorAll('.hidden');
+const repairButton = document.querySelector('.repair__btn');
+const repairicon = document.querySelector('.repair__icon');
+let repairisHidden = true;
+
+repairButton.addEventListener('click', () => {
+  if (repairisHidden) {
+    lastFourItems.forEach((slide) => {
+      slide.classList.remove('hidden');
+    });
+    if (repairicon) repairicon.classList.add('repair__icon-open');
+    repairButton.textContent = 'Скрыть';
+    repairisHidden = false;
+  } else {
+    lastFourItems.forEach((slide) => {
+      slide.classList.add('hidden');
+    });
+    if (repairicon) repairicon.classList.remove('repair__icon-open');
+    repairButton.textContent = 'Показать все';
+    repairisHidden = true;
+  }
+});

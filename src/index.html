@@ -133,7 +133,7 @@
     </div>
     <div class="swiper brands__slider">
         <div class="swiper-wrapper brands__wrapper">
-            <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
+            <div class="swiper-slide brands__slide"><img class="brands__logo brand-first" src="./img/cat1 lenovo.svg" alt="lenovo-icons"></div>
             <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy samsung.svg" alt="samsung-icons"></div>
             <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy apple.svg" alt="apple-icons"></div>
             <div class="swiper-slide brands__slide"><img class="brands__logo" src="./img/cat1 copy viewsonic.svg" alt="viewsonic-icons"></div>
@@ -158,75 +158,103 @@
 
      <div class="all_meny">
         <div class="repair">
-          <div class="repair__header">
-            <h1 class="repair--title">РЕМОНТ РАЗЛИЧНЫХ ВИДОВ ТЕХНИКИ</h1>
-          </div>
-        <ul class="repair__meny">
-        <li class="repair--el">Ремонт ноутбуков<img class="repair--icon" src="./img/go.svg" alt="go"></li>
-        <li class="repair--el">Ремонт планшетов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
-        <li class="repair--el">Ремонт ПК <img class="repair--icon" src="./img/go.svg" alt="go"></li>
-        <li class="repair--el">Ремонт  мониторов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
-    </ul>
-    </div>
+            <div class="repair__header">
+                <h1 class="repair--title">РЕМОНТ РАЗЛИЧНЫХ ВИДОВ ТЕХНИКИ</h1>
+            </div>
+            <div class="repair-container swiper">
+                <ul class="repair__meny swiper-wrapper">
+                    <li class="repair--el swiper-slide">Ремонт ноутбуков<img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                    <li class="repair--el swiper-slide">Ремонт планшетов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                    <li class="repair--el swiper-slide">Ремонт ПК <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                    <li class="repair--el swiper-slide">Ремонт  мониторов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                    
+                    <li class="repair--el hidden swiper-slide">Ремонт ноутбуков<img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                    <li class="repair--el hidden swiper-slide">Ремонт планшетов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                    <li class="repair--el hidden swiper-slide">Ремонт ПК <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                    <li class="repair--el hidden swiper-slide">Ремонт  мониторов <img class="repair--icon" src="./img/go.svg" alt="go"></li>
+                </ul>
+                <div class="repair-pagination swiper-pagination"></div>
+            </div>
+    
     <div class="repair--open">
-        <img src="./img/expand.svg" alt="expand images"><button class="repair__btn">Показать все</button>
+        <img class="repair__icon" src="./img/expand.svg" alt="expand images"><button class="repair__btn">Показать все</button>
     </div>
 
     <section class="price">
+        <div class="price__header">
+            <h2 class="price__title">ЦЕНЫ НА УСЛУГИ</h2>
+        </div>
 
-      <div class="price__title">
+        <div class="price__swiper swiper">
+            <div class="price__list swiper-wrapper">
 
-        <h2>ЦЕНЫ НА УСЛУГИ</h2>
-
-      </div>
-    
-        <div class="price__list">
-            <ul class="price__row">
+            <ul class="price__row-first">
             <li>Ремонтные услуги</li>
             <li>Цена</li>
             <li>Срок</li>
             <li></li>
         </ul>
 
-            <ul class="price__row">
+            <ul class="price__row swiper-slide">
+                <li class="price-setting">Ремонтные услуги</li>
                 <li>Диагностика</li>
+                <li class="price-setting">Цена</li>
                 <li>Бесплатно</li>
+                <li class="price-setting">Срок</li>
                 <li>30 мин</li>
-                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="price-icon"><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
                 <li class="border"></li>
             </ul>
 
-            <ul class="price__row">
+            <ul class="price__row swiper-slide">
+                <li class="price-setting">Ремонтные услуги</li>
                 <li>Замена дисплея</li>
+                <li class="price-setting">Цена</li>
                 <li>1 000 ₽</li>
+                <li class="price-setting">Срок</li>
                 <li>30-120 мин</li>
-                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="price-icon"><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
                 <li class="border"></li>
             </ul>
 
-            <ul class="price__row">
+            <ul class="price__row swiper-slide">
+                <li class="price-setting">Ремонтные услуги</li>
                 <li>Замена полифонического динамика</li>
+                <li class="price-setting">Цена</li>
                 <li>1 000 ₽</li>
+                <li class="price-setting">Срок</li>
                 <li>30-120 мин</li>
-                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="price-icon"><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
                 <li class="border"></li>
             </ul>
 
-            <ul class="price__row">
+            <ul class="price__row swiper-slide">
+                <li class="price-setting">Ремонтные услуги</li>
                 <li>Тестирование с выдачей технического заключения</li>
+                <li class="price-setting">Цена</li>
                 <li>1 000 ₽</li>
+                <li class="price-setting">Срок</li>
                 <li>30-120 мин</li>
-                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="price-icon"><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
                 <li class="border"></li>
             </ul>
 
-            <ul class="price__row">
+            <ul class="price__row swiper-slide">
+                <li class="price-setting">Ремонтные услуги</li>
                 <li>Замена программного обеспечения</li>
+                <li class="price-setting">Цена</li>
                 <li>1 000 ₽</li>
+                <li class="price-setting">Срок</li>
                 <li>30-120 мин</li>
-                <li><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
+                <li class="price-icon"><img src="./img/Group 10 Copy 4.png" alt="заказать картинка"></li>
             </ul>
         </div>
+
+        <div class="price__pagination swiper-pagination"></div>
+
+        </div>
+    
+        
 
         <div class="price__footer">
 
@@ -248,11 +276,11 @@
             <p> Разработано командой Apesong </p>
         </div>
 
-        <div>
+        <div class="price__footer">
             <p>Политика конфиденциальности</p>
         </div>
 
-        <div>
+        <div class="price__footer">
             <p>Информация, размещенная на данной странице, не является публичной офертой</p>
         </div>
     </div>

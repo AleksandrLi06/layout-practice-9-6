@@ -1,6 +1,5 @@
 // Entry point for styles: fonts first, then one @use per block
 @use 'fonts';
-@use 'blocks/page';
 @use 'block1';
 @use 'block2';
 @use 'block3';
