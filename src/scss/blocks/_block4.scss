@@ -25,7 +25,11 @@ h2 {
 .swiper {
   width: 100%;
 }
-.swiper-wrapper {
+
+.price__swiper {
+  padding: 32px;
+}
+.repair__meny {
   display: flex;
   align-items: center;
   gap: 16px;
@@ -160,6 +164,7 @@ ul {
     width: 240px !important;
     height: 160px !important;
     background-color: #ffffff;
+    padding: 10px;
   }
 
   .repair__icon-open {
@@ -178,6 +183,18 @@ ul {
     height: 24px;
     margin-top: 24px;
   }
+  .price__swiper {
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    overflow: hidden;
+    list-style: none;
+    padding: 0;
+    z-index: 1;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+  }
   .swiper-pagination,
   .price__pagination {
     display: none !important;
@@ -192,7 +209,7 @@ ul {
   .price__list {
     display: block !important;
     transform: none !important;
-    padding: 0;
+    padding: 0 24px !important;
   }
   .price__row-first {
     display: grid;
@@ -206,14 +223,17 @@ ul {
     display: grid !important;
     grid-template-columns: 2.5fr 1fr 1fr 120px;
     width: 100% !important;
+    margin-left: 32px;
+    margin-right: 32px;
     height: auto;
     min-height: 64px;
     color: #1b1c21;
     background-color: #ffffff;
     align-items: center;
     padding: 16px 24px 0;
-    margin: 0;
+    margin: 0 !important;
     border-radius: 0;
+    box-sizing: border-box;
   }
   .price__row:first-child {
     background-color: transparent;

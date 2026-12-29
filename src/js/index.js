@@ -18,6 +18,32 @@ const swiper = new Swiper('.swiper', {
     clickable: true
   }
 })
+
+const aboutButton = document.querySelector('.about__more-btn')
+const aboutText = document.querySelectorAll('.about__text--more')
+const aboutIcon = document.querySelector('.about__more-icon')
+let aboutIsHidden = true
+
+if (aboutButton) {
+  aboutButton.addEventListener('click', () => {
+    if (aboutIsHidden) {
+      aboutText.forEach((slide) => {
+        slide.classList.remove('about__text--more')
+      })
+      if (aboutIcon) aboutIcon.classList.add('about__more-icon--open')
+      aboutButton.lastChild.textContent = ' Скрыть'
+      aboutIsHidden = false
+    } else {
+      aboutText.forEach((slide) => {
+        slide.classList.add('about__text--more')
+      })
+      if (aboutIcon) aboutIcon.classList.remove('about__more-icon--open')
+      aboutButton.lastChild.textContent = ' Читать далее'
+      aboutIsHidden = true
+    }
+  })
+}
+
 // !-- ТРЕТЬЯ ЧАСТЬ  -->
 
 const hiddenSlides = document.querySelectorAll('.brands__slide--hidden')
@@ -106,25 +132,25 @@ if (backdrop && navMenu) {
 //  },
 // });
 
-const lastFourItems = document.querySelectorAll('.hidden');
-const repairButton = document.querySelector('.repair__btn');
-const repairicon = document.querySelector('.repair__icon');
-let repairisHidden = true;
+const lastFourItems = document.querySelectorAll('.hidden')
+const repairButton = document.querySelector('.repair__btn')
+const repairicon = document.querySelector('.repair__icon')
+let repairisHidden = true
 
 repairButton.addEventListener('click', () => {
   if (repairisHidden) {
     lastFourItems.forEach((slide) => {
-      slide.classList.remove('hidden');
-    });
-    if (repairicon) repairicon.classList.add('repair__icon-open');
-    repairButton.textContent = 'Скрыть';
-    repairisHidden = false;
+      slide.classList.remove('hidden')
+    })
+    if (repairicon) repairicon.classList.add('repair__icon-open')
+    repairButton.textContent = 'Скрыть'
+    repairisHidden = false
   } else {
     lastFourItems.forEach((slide) => {
-      slide.classList.add('hidden');
-    });
-    if (repairicon) repairicon.classList.remove('repair__icon-open');
-    repairButton.textContent = 'Показать все';
-    repairisHidden = true;
+      slide.classList.add('hidden')
+    })
+    if (repairicon) repairicon.classList.remove('repair__icon-open')
+    repairButton.textContent = 'Показать все'
+    repairisHidden = true
   }
-});
+})

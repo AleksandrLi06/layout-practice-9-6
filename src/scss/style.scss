@@ -1,7 +1,7 @@
 // Entry point for styles: fonts first, then one @use per block
 @use 'fonts';
 @use 'block1';
-@use 'block2';
+@use '_siderbar.scss';
 @use 'block3';
 @use 'blocks/block4';
 
@@ -11,9 +11,18 @@ body {
   margin: 0;
 }
 
+.main-content {
+  background-color: #F8F8F8;
+  min-width: 0; 
+  flex: 1;
+}
+
 @media (min-width: 1020px) {
   body {
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
+    margin: 0;
+     background-color: #ffffff; 
   }
 }
+

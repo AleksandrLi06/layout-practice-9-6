@@ -17,7 +17,7 @@
 .brands__slider {
   width: 100%;
 }
-.brand-first {
+img[alt='lenovo-icons'] {
   width: 240px;
 }
 .brands__wrapper {
@@ -39,7 +39,7 @@
   margin-top: 18px;
   text-align: center;
   color: black;
-  width: 200px !important;
+  width: 100% !important;
   height: 40px;
 }
 
@@ -92,6 +92,12 @@
   .brands__wrapper {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
+    padding-left: 0;
+  }
+
+  .brands__slider {
+    flex: 1;
+    min-width: 0;
   }
 
   .brands__pagination {

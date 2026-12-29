@@ -1,5 +1,6 @@
 .nav-menu {
-  display: none ;
+   visibility: hidden;
+   opacity: 0;
   position: fixed;
   top: 0;
   left: 0;
@@ -9,9 +10,13 @@
 }
 
 .nav-menu--open {
-  display: block;
+  // display: block;
+   visibility: visible;
+  opacity: 1;
 }
-
+.nav-menu--open .nav-menu__content {
+  transform: translateX(0); 
+}
 .nav-menu__content {
   z-index: 2;
   position: relative;
@@ -24,6 +29,8 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transform: translateX(-100%);
+   transition: transform 0.3s ease;
 }
 .nav-menu__left {
   display: flex;
@@ -106,15 +113,29 @@ img:hover {
 @media (min-width: 1020px) {
   .nav-menu {
     display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
     width: 320px;
+    height: auto;
     position: static;
     flex-shrink: 0;
     z-index: auto;
-    height: 100%;
+    height: auto;
      top: auto;
     left: auto;
     right: auto;
     bottom: auto;
+    background-color: #ffffff; 
+  }
+  .nav-menu__content {
+    height: auto;
+    position: sticky;
+    flex-shrink: 0;
+    z-index: auto;
+    height: 100vh;
+    gap: 80px;
+     top: 0;
+     transform: translateX(0) !important;
 
   }
 
