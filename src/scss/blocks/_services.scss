@@ -1,0 +1,138 @@
+.services__title-wrap {
+  border-left: 3px solid #41f6d7;
+  padding: 16px;
+  height: 30px;
+  align-items: center;
+  display: flex;
+  margin-left: -32px;
+}
+
+.services__title {
+  width: 304;
+  height: 40;
+  margin: 24px 16px;
+  font-family: 'TTLakesBold';
+  color: #1b1c21;
+}
+
+.services__actions {
+  display: none;
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin-left: 16px;
+  margin-top: 16px;
+  overflow: scroll;
+  width: 100%;
+}
+.nav__list .nav__item:first-child .nav__btn {
+  border: 2px solid #b8ffec;
+}
+.nav__list .nav__item:last-child {
+  display: none;
+}
+.nav__item {
+  padding: 10px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.nav__btn,
+.nav__btn--last {
+  width: auto;
+   font-size: 16px;
+  padding: 8px 16px;
+  white-space: nowrap;
+}
+
+@media (min-width: 598px) {
+ 
+  .services__title-wrap {
+    border-left: 3px solid #41f6d7;
+    padding: 16px;
+    height: 30px;
+    align-items: center;
+    display: flex;
+  }
+
+
+  .services__title {
+    width: 257;
+    height: 40;
+    margin: 24px 16px;
+  }
+
+    .nav__list {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin-left: 16px;
+    margin-top: 16px;
+    overflow: scroll;
+  }
+  .nav__list .nav__item:last-child {
+    display: none;
+  }
+
+}
+
+
+@media (min-width: 1020px) {
+ 
+  .services {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .services__actions {
+    display: flex;
+  }
+  .services__action-icon {
+    padding: 5px;
+  }
+
+  .services__action-btn {
+    color: #1b1c21;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+  }
+  .services__action-btn:focus {
+    border: none;
+    background-color: #f8f8f8;
+  }
+
+   .nav__list {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    margin-top: 16px;
+    overflow: hidden;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+  }
+  .nav__list .nav__item:last-child {
+    display: block;
+    /* flex-basis: 100%; */
+  }
+  .nav__btn {
+    font-size: 18px;
+    padding: 8px 16px;
+    width: auto;
+  }
+  .nav__btn--last {
+    width: auto;
+    height: auto;
+    font-size: 18px;
+    padding: 8px 16px;
+    margin: 0;
+    align-items: center;
+  }
+}

@@ -1,9 +1,13 @@
 // Entry point for styles: fonts first, then one @use per block
-@use 'fonts';
-@use 'block1';
-@use '_siderbar.scss';
-@use 'block3';
-@use 'blocks/block4';
+@use 'blocks/about';
+@use 'blocks/brands';
+@use 'blocks/fonts';
+@use 'blocks/footer';
+@use 'blocks/header';
+@use 'blocks/prices';
+@use 'blocks/repair';
+@use 'blocks/services';
+@use 'blocks/siderbar';
 
 body {
   background-color: #f8f8f8;
@@ -15,6 +19,17 @@ body {
   background-color: #F8F8F8;
   min-width: 0; 
   flex: 1;
+}
+.all_meny {
+  margin-left: 16px;
+}
+
+@media (min-width: 598px) {
+  .all_meny {
+    margin-left: 32px;
+  }
+ 
+  
 }
 
 @media (min-width: 1020px) {

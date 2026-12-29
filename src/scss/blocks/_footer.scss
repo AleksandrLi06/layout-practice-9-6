@@ -1,0 +1,46 @@
+
+.price__footer,
+.price__footer-first {
+  color: #7e7e82;
+}
+.price__footer-info {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 16px;
+}
+.price__footer-info p {
+  margin: 0;
+}
+
+@media (min-width: 598px) { 
+    .price__footer {
+    margin-top: 24px;
+    max-width: 421px;
+  }
+  .price__note {
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height: 20px;
+    color: #1b1c21;
+  }
+
+  .price__offer-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #1b1c21;
+    text-decoration: none;
+  }
+  .price__footer-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 20px;
+    color: #7e7e82;
+  }
+}
